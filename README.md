@@ -29,6 +29,48 @@ Built with React (Vite), Express.js, Node.js, and PostgreSQL.
 
 ---
 
+## Screenshots (Demo User Walkthrough)
+
+### Login & Registration
+
+**Login Page**
+
+![Sweety Login Page](docs/screenshots/01-login.png)
+
+**Registration Page**
+
+![Sweety Registration Page](docs/screenshots/02-register.png)
+
+### Dashboard & Reading Entry
+
+**Dashboard Overview (Demo User: Deepa Nataraj)**
+
+![Sweety Dashboard with Readings](docs/screenshots/03-dashboard.png)
+
+**Add Reading Form**
+
+![Sweety Add Reading Modal Form](docs/screenshots/04-add-reading.png)
+
+**Validation Error (Out-of-Range Value: `39`)**
+
+![Sweety Validation Error for Value 39](docs/screenshots/05-validation-error.png)
+
+### Reading History (Filter, Sort, Edit & Delete)
+
+![Sweety Readings History with Edit and Delete](docs/screenshots/06-readings-history.png)
+
+### Reports (Daily, Month-to-Date & Previous Month)
+
+**Daily Report**
+
+![Sweety Daily Report](docs/screenshots/07-reports-daily.png)
+
+**Month-to-Date & Previous Month Reports**
+
+![Sweety Month-to-Date and Previous Month Reports](docs/screenshots/07-reports-monthly.png)
+
+---
+
 ## Technology Stack
 
 - **Frontend**: React 19, Vite 6, JavaScript (ES6+), React Router v7, React Context API & Hooks, Axios, Lucide icons, Responsive CSS
@@ -182,6 +224,8 @@ Run backend integration tests (requires `sweety_test_db` configured in `server/.
 cd server
 npm test
 ```
+
+![PowerShell showing npm test with all 18 tests passing](docs/screenshots/08-npm-test.png)
 
 Build the frontend for production:
 ```bash
