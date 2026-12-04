@@ -12,6 +12,8 @@ const notFoundHandler = require('./middleware/notFound');
 const errorHandler = require('./middleware/errorHandler');
 
 const app = express();
+app.set('trust proxy', 1);
+
 
 app.use(helmet());
 app.use(
